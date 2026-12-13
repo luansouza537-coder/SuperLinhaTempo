@@ -17,7 +17,7 @@
   }
 
   function textoBusca(item) {
-    return [item.ano, formatarAno(item.ano), item.titulo, item.autor, item.obra,
+    return [item.ano, formatarAno(item.ano), item.periodo, item.local, item.titulo, item.autor, item.obra,
       item.descricao, item.importancia, ...(item.tags || [])].join(" ").toLowerCase();
   }
 
@@ -42,9 +42,10 @@
       li.className = "ano-item";
       const btn = document.createElement("button");
       btn.className = "ano-botao";
+      const sub = [item.periodo, item.local].filter(Boolean).join(" · ");
       btn.innerHTML = `<span class="ano">${formatarAno(item.ano)}</span>
         <span class="ano-titulo">${item.titulo || ""}</span>
-        <span class="ano-autor">${item.autor || ""}</span>`;
+        <span class="ano-autor">${sub}</span>`;
       btn.addEventListener("click", () => abrirDetalhe(item, btn));
       li.appendChild(btn);
       listaAnos.appendChild(li);
@@ -60,7 +61,9 @@
     document.querySelectorAll(".ano-botao.selecionado").forEach((b) => b.classList.remove("selecionado"));
     btn.classList.add("selecionado");
     $("det-ano").textContent = formatarAno(item.ano);
+    $("det-periodo").textContent = item.periodo ? `Período: ${item.periodo}` : "";
     $("det-titulo").textContent = item.titulo || "";
+    $("det-local").textContent = item.local || "—";
     $("det-autor").textContent = item.autor || "—";
     $("det-obra").textContent = item.obra || "—";
     $("det-descricao").textContent = item.descricao || "—";
@@ -70,7 +73,8 @@
     $("det-referencias").innerHTML = refs.length
       ? refs.map((r) => {
           const titulo = r.link ? `<a href="${r.link}" target="_blank" rel="noopener">${r.titulo}</a>` : r.titulo;
-          return `<li><span class="ref-tipo">${r.tipo || "ref"}</span> ${titulo}${r.autor ? ` — ${r.autor}` : ""}</li>`;
+          const extra = [r.obra ? `In: ${r.obra}` : "", r.paginas ? `p. ${r.paginas}` : ""].filter(Boolean).join(", ");
+          return `<li><span class="ref-tipo">${r.tipo || "ref"}</span> ${titulo}${r.autor ? ` — ${r.autor}` : ""}${extra ? `<br><small>${extra}</small>` : ""}</li>`;
         }).join("")
       : "<li class='sem-ref'>Nenhuma referência adicionada.</li>";
     detalhe.hidden = false;
