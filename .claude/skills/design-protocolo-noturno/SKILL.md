@@ -1,6 +1,7 @@
 ---
 name: design-protocolo-noturno
-description: Sistema visual obrigatório para criar ou revisar qualquer site, landing page, página, componente ou tela de interface. Tela escura de "protocolo de dados": fundo quase preto, um único azul elétrico (#0000ff) como sinal, cantos de 2px, nada de sombras, rótulos em fonte monoespaçada com prefixo "•" e textura ASCII no hero. Use sempre que o pedido envolver HTML/CSS, Tailwind, React, layout, cores, tipografia, botões, cards, navegação ou "deixar o site bonito", mesmo que o pedido não cite esta skill ou o design.md.
+description: >-
+  Sistema visual obrigatório para criar ou revisar qualquer site, landing page, página, componente ou tela de interface. Tela escura de "protocolo de dados", com fundo quase preto, um único azul elétrico (#0000ff) como sinal, cantos de 2px, nada de sombras, rótulos em fonte monoespaçada com prefixo "•" e textura ASCII no hero. Use sempre que o pedido envolver HTML/CSS, Tailwind, React, layout, cores, tipografia, botões, cards, navegação ou "deixar o site bonito", mesmo que o pedido não cite esta skill ou o design.md.
 ---
 
 # Design Protocolo Noturno
