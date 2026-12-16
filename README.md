@@ -1,0 +1,50 @@
+# Grande Linha do Tempo da Pedagogia
+
+Três linhas do tempo, em abas: **RS**, **Brasil** e **Mundo**. Os anos aparecem do mais recente ao mais antigo; clicar num ano abre o acontecimento, quem participou, o documento ou obra, a importância para a educação e as fontes.
+
+## Estrutura
+
+```
+index.html        página
+css/style.css     visual (sistema Design Protocolo Noturno)
+js/app.js         funcionamento (abas, busca, filtro, detalhe)
+dados/fontes.js   materiais de estudo e leituras citadas
+dados/rs.js       acontecimentos do RS
+dados/brasil.js   acontecimentos do Brasil
+dados/mundo.js    acontecimentos do Mundo
+```
+
+## Como adicionar um acontecimento
+
+Em `dados/<aba>.js`, coloque itens dentro da lista:
+
+```js
+{
+  ano: 1932,                 // número; use negativo para a.C. (ex.: -400)
+  periodo: "1932–1937",      // opcional
+  local: "Cidade",           // opcional
+  titulo: "Título do acontecimento",
+  autor: "Pessoas ou grupos envolvidos",
+  obra: "Lei, documento ou obra",
+  descricao: "O que aconteceu.",
+  importancia: "Por que foi importante para a educação.",
+  nota: "Opcional: correção ou aviso sobre a fonte.",
+  tags: ["Tema 1", "Tema 2"],
+  referencias: [
+    material(1, "4–6"),      // unidade do material e páginas do PDF
+    LEITURAS.ldb,            // leitura já cadastrada em dados/fontes.js
+    { tipo: "artigo", titulo: "Título", autor: "Autor", link: "https://..." }
+  ]
+}
+```
+
+A ordem no arquivo não importa: a página ordena do ano mais recente ao mais antigo.
+
+## Fontes
+
+- **Brasil e Mundo:** material da disciplina "Organização do Trabalho Pedagógico nos Anos Iniciais do Ensino Fundamental", Unidades 1 a 4 (arquivos `Aula_1.pdf` a `Aula_4.pdf`). Os PDFs não estão no repositório; cada acontecimento indica o arquivo e a página.
+
+## Rodar
+
+- **Local:** abra `index.html` no navegador.
+- **Vercel:** importe o repositório em vercel.com (Framework Preset: *Other*, sem comando de build). Cada push publica de novo.

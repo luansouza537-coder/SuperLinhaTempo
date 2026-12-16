@@ -1,0 +1,76 @@
+// Fontes usadas nas linhas do tempo.
+// Cada acontecimento aponta para o material e a página do PDF de onde veio.
+window.DADOS = window.DADOS || {};
+
+(function () {
+  // Material da disciplina "Organização do Trabalho Pedagógico nos Anos
+  // Iniciais do Ensino Fundamental". Cada arquivo é uma unidade; as aulas
+  // começam nas páginas indicadas em "aulas".
+  const UNIDADES = {
+    1: {
+      arquivo: "Aula_1.pdf",
+      nome: "Unidade 1 — Histórico e princípios básicos do ensino fundamental no Brasil",
+      aulas: [
+        { n: 1, titulo: "Trajetória histórica", inicio: 1 },
+        { n: 2, titulo: "Concepção do sujeito estudante", inicio: 12 },
+        { n: 3, titulo: "Base legal dos anos iniciais do ensino fundamental", inicio: 23 },
+        { n: 4, titulo: "Razões implícitas e implicações práticas para o ensino de 9 anos", inicio: 34 },
+        { n: 5, titulo: "Encerramento da unidade", inicio: 46 }
+      ]
+    },
+    2: {
+      arquivo: "Aula_2.pdf",
+      nome: "Unidade 2 — O ensino fundamental na BNCC",
+      aulas: [
+        { n: 1, titulo: "Contextualizando a BNCC", inicio: 1 },
+        { n: 2, titulo: "A organização do ensino fundamental na BNCC", inicio: 9 },
+        { n: 3, titulo: "Competências e habilidades propostas pela BNCC", inicio: 23 },
+        { n: 4, titulo: "A importância da BNCC para o professor", inicio: 35 },
+        { n: 5, titulo: "Encerramento da unidade", inicio: 45 }
+      ]
+    },
+    3: {
+      arquivo: "Aula_3.pdf",
+      nome: "Unidade 3 — Currículo e Projeto Político Pedagógico nos anos iniciais",
+      aulas: [
+        { n: 1, titulo: "Conceitualizando currículo", inicio: 1 },
+        { n: 3, titulo: "Aspectos a serem considerados na elaboração do PPP", inicio: 17 },
+        { n: 5, titulo: "Encerramento da unidade", inicio: 36 }
+      ]
+    }
+  };
+
+  // material(unidade, "4–6") devolve a referência com a aula certa.
+  window.material = function (u, paginas) {
+    const un = UNIDADES[u];
+    const primeira = parseInt(String(paginas), 10);
+    const aula = un.aulas.filter((a) => a.inicio <= primeira).pop();
+    return {
+      tipo: "material",
+      titulo: `Aula ${aula.n}: ${aula.titulo}`,
+      obra: un.nome,
+      arquivo: un.arquivo,
+      paginas: String(paginas)
+    };
+  };
+
+  // Leituras citadas pelo próprio material (referências das aulas).
+  window.LEITURAS = {
+    saviani2011: { tipo: "livro", titulo: "História das ideias pedagógicas no Brasil", autor: "Dermeval Saviani (Autores Associados, 2011)" },
+    saviani2013: { tipo: "livro", titulo: "História das ideias pedagógicas no Brasil, 4. ed.", autor: "Dermeval Saviani (Autores Associados, 2013)" },
+    menardi: { tipo: "tese", titulo: "A educação na literatura de viagem e na literatura jesuítica – séculos XVI e XVII", autor: "A. P. S. Menardi (Unicamp, 2010)" },
+    ratio: { tipo: "artigo", titulo: "O Ratio Studiorum e seus processos pedagógicos", autor: "A. M. da S. Toyshima; C. J. Costa (UEM, 2012)", link: "http://www.ppe.uem.br/publicacoes/seminario_ppe_2012/trabalhos/co_05/104.pdf" },
+    veiga: { tipo: "artigo", titulo: "Escola pública para os negros e os pobres no Brasil: uma invenção imperial", autor: "Cynthia Greive Veiga (Revista Brasileira de Educação, v. 13, n. 39, 2008)" },
+    cf1988: { tipo: "lei", titulo: "Constituição da República Federativa do Brasil de 1988", link: "http://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" },
+    ldb: { tipo: "lei", titulo: "Lei nº 9.394, de 20 de dezembro de 1996 (LDB)", link: "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm" },
+    pne2001: { tipo: "lei", titulo: "Lei nº 10.172, de 9 de janeiro de 2001 (PNE)", link: "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10172.htm" },
+    lei11114: { tipo: "lei", titulo: "Lei nº 11.114, de 16 de maio de 2005", link: "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11114.htm" },
+    lei11274: { tipo: "lei", titulo: "Lei nº 11.274, de 6 de fevereiro de 2006", link: "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11274.htm" },
+    parecer6_2005: { tipo: "parecer", titulo: "Parecer CNE/CEB nº 6, de 8 de junho de 2005", link: "https://portal.mec.gov.br/cne/arquivos/pdf/pceb006_05.pdf" },
+    parecer18_2005: { tipo: "parecer", titulo: "Parecer CNE/CEB nº 18, de 15 de setembro de 2005", link: "https://portal.mec.gov.br/cne/arquivos/pdf/pceb018_05.pdf" },
+    parecer5_2007: { tipo: "parecer", titulo: "Parecer CNE/CEB nº 5, de 1º de fevereiro de 2007", link: "https://portal.mec.gov.br/cne/arquivos/pdf/pceb005_07.pdf" },
+    parecer4_2008: { tipo: "parecer", titulo: "Parecer CNE/CEB nº 4, de 20 de fevereiro de 2008", link: "https://portal.mec.gov.br/cne/arquivos/pdf/2008/pceb004_08.pdf" },
+    resolucao7_2010: { tipo: "resolução", titulo: "Resolução CNE/CEB nº 7, de 14 de dezembro de 2010 (DCN do ensino fundamental de 9 anos)", link: "https://portal.mec.gov.br/dmdocuments/rceb007_10.pdf" },
+    bncc: { tipo: "documento", titulo: "Base Nacional Comum Curricular", autor: "MEC, 2018" }
+  };
+})();

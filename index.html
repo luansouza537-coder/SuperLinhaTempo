@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grande Linha do Tempo da Pedagogia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav__inner">
+      <a class="nav__logo" href="#topo">Grande Linha do Tempo da Pedagogia</a>
+      <ul class="nav__links" role="tablist" aria-label="Linhas do tempo">
+        <li><button class="pixel-link aba" role="tab" data-aba="rs" aria-selected="false">RS</button></li>
+        <li><button class="pixel-link aba" role="tab" data-aba="brasil" aria-selected="true">Brasil</button></li>
+        <li><button class="pixel-link aba" role="tab" data-aba="mundo" aria-selected="false">Mundo</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="topo">
+    <pre class="hero__ascii" id="ascii" aria-hidden="true"></pre>
+    <span class="beacon" aria-hidden="true"></span>
+    <div class="container hero__wrap">
+      <div class="hero__content">
+        <p class="label">História da educação</p>
+        <h1>Grande Linha do Tempo da Pedagogia</h1>
+        <p class="hero__text">Três linhas do tempo, do ano mais recente ao mais antigo: Rio Grande do Sul, Brasil e Mundo. Clique num ano para ver o acontecimento, quem participou, por que foi importante para a educação e de onde veio a informação.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--primary" href="#linha">Ver linha do tempo</a>
+          <a class="btn btn--ghost" href="#fontes">→ Fontes</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="band">
+    <div class="container band__inner" id="contagem" aria-live="polite"></div>
+  </div>
+
+  <main class="section" id="linha">
+    <div class="container">
+      <div class="section-head">
+        <p class="label" id="aba-rotulo"></p>
+        <h2 id="aba-titulo"></h2>
+        <p id="aba-subtitulo">Do ano mais recente ao mais antigo.</p>
+      </div>
+
+      <div class="ferramentas">
+        <label class="campo campo--busca">
+          <span class="label">Buscar</span>
+          <input id="busca" type="search" placeholder="Ano, pessoa, lei ou tema">
+        </label>
+        <label class="campo">
+          <span class="label">Tema</span>
+          <select id="filtro-tag"><option value="">Todos os temas</option></select>
+        </label>
+      </div>
+
+      <div class="linha" id="linha-grade">
+        <ol id="anos" class="anos"></ol>
+        <p id="vazio" class="vazio" hidden></p>
+
+        <aside id="detalhe" class="detalhe" hidden aria-live="polite">
+          <div class="detalhe__topo">
+            <p class="label" id="det-ano"></p>
+            <button id="fechar" class="btn btn--neutral btn--pill" aria-label="Fechar">Fechar</button>
+          </div>
+          <h3 id="det-titulo"></h3>
+          <dl class="det-meta" id="det-meta"></dl>
+          <p class="det-rotulo label">Acontecimento</p>
+          <p id="det-descricao"></p>
+          <p class="det-rotulo label">Importância para a educação</p>
+          <p id="det-importancia"></p>
+          <div id="det-nota" class="nota" hidden>
+            <p class="label">Nota de revisão</p>
+            <p id="det-nota-texto"></p>
+          </div>
+          <div id="det-tags" class="tags"></div>
+          <p class="det-rotulo label">Fontes e leituras</p>
+          <ul id="det-referencias" class="referencias"></ul>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="rodape" id="fontes">
+    <div class="container">
+      <p class="label">Fontes</p>
+      <p class="rodape__texto">Brasil e Mundo: material da disciplina "Organização do Trabalho Pedagógico nos Anos Iniciais do Ensino Fundamental", Unidades 1 a 4. Cada acontecimento indica a unidade, a aula e a página do PDF. Onde o material tem um erro, a correção aparece como nota de revisão.</p>
+      <p class="rodape__caption">Grande Linha do Tempo da Pedagogia</p>
+    </div>
+  </footer>
+
+  <script src="dados/fontes.js"></script>
+  <script src="dados/rs.js"></script>
+  <script src="dados/brasil.js"></script>
+  <script src="dados/mundo.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
