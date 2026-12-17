@@ -12,6 +12,8 @@ dados/fontes.js   materiais de estudo e leituras citadas
 dados/rs.js       acontecimentos do RS
 dados/brasil.js   acontecimentos do Brasil
 dados/mundo.js    acontecimentos do Mundo
+dados/imagens.js  imagens históricas (crédito e licença)
+imagens/          arquivos das imagens
 ```
 
 ## Como adicionar um acontecimento
@@ -43,6 +45,10 @@ A ordem no arquivo não importa: a página ordena do ano mais recente ao mais an
 ## Fontes
 
 - **Brasil e Mundo:** material da disciplina "Organização do Trabalho Pedagógico nos Anos Iniciais do Ensino Fundamental", Unidades 1 a 4 (arquivos `Aula_1.pdf` a `Aula_4.pdf`). Os PDFs não estão no repositório; cada acontecimento indica o arquivo e a página.
+
+## Imagens
+
+As imagens ficam em `imagens/` e os dados delas em `dados/imagens.js`. Cada uma se liga ao acontecimento da mesma aba e ano. Todas vêm do Wikimedia Commons e são de domínio público ou de licença livre (CC0, CC BY, CC BY 3.0 BR). O site mostra legenda, autor, licença e link para a página de origem de cada uma. Ao trocar ou incluir uma imagem, mantenha esses créditos.
 
 ## Rodar
 

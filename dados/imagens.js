@@ -1,0 +1,134 @@
+// Imagens históricas do Wikimedia Commons, com autor, licença e página de origem.
+// Ligadas aos acontecimentos por aba e ano.
+window.IMAGENS = {
+  "brasil-1500-primeira-missa": {
+    "arquivo": "imagens/brasil-1500-primeira-missa.jpg",
+    "legenda": "Primeira Missa no Brasil (1860), de Victor Meirelles. A pintura imagina o encontro de portugueses e indígenas em 1500, com o olhar idealizado do século XIX.",
+    "alt": "Primeira Missa no Brasil (1860), de Victor Meirelles. A pintura imagina o encontro de portugueses e indígenas em 1500, com o olhar idealizado do século XIX.",
+    "autor": "Victor Meirelles, 1860",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Meirelles-primeiramissa2.jpg",
+    "aba": "brasil",
+    "ano": 1500
+  },
+  "brasil-1549-nobrega": {
+    "arquivo": "imagens/brasil-1549-nobrega.jpg",
+    "legenda": "Nóbrega e seus companheiros (c. 1843), de Manuel Joaquim de Melo Corte Real. Manuel da Nóbrega chefiava os jesuítas que chegaram com Tomé de Sousa. A cena mostra a visão dos colonizadores sobre os indígenas.",
+    "alt": "Nóbrega e seus companheiros (c. 1843), de Manuel Joaquim de Melo Corte Real. Manuel da Nóbrega chefiava os jesuítas que chegaram com Tomé de Sousa. A cena mostra a visão dos colonizadores sobre os indígenas.",
+    "autor": "Manuel Joaquim de Melo Corte Real, c. 1843",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Manuel_Joaquim_de_Melo_Corte_Real_-_N%C3%B3brega_e_seus_companheiros.jpg",
+    "aba": "brasil",
+    "ano": 1549
+  },
+  "brasil-1759-pombal": {
+    "arquivo": "imagens/brasil-1759-pombal.jpg",
+    "legenda": "Retrato do Marquês de Pombal (1766), de Louis-Michel van Loo e Joseph Vernet.",
+    "alt": "Retrato do Marquês de Pombal (1766), de Louis-Michel van Loo e Joseph Vernet.",
+    "autor": "Louis-Michel van Loo e Joseph Vernet, 1766",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Marques_de_Pombal.jpg",
+    "aba": "brasil",
+    "ano": 1759
+  },
+  "brasil-1808-embarque-corte": {
+    "arquivo": "imagens/brasil-1808-embarque-corte.jpg",
+    "legenda": "Embarque do Príncipe Regente D. João para o Brasil, em Lisboa, em 1807. Pintura de Giuseppe Gianni (c. 1830–1840).",
+    "alt": "Embarque do Príncipe Regente D. João para o Brasil, em Lisboa, em 1807. Pintura de Giuseppe Gianni (c. 1830–1840).",
+    "autor": "Giuseppe Gianni, c. 1830–1840",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Giuseppe_Gianni_-_Embarque_do_Pr%C3%ADncipe_Regente_D._Jo%C3%A3o_VI_para_o_Brasil.jpg",
+    "aba": "brasil",
+    "ano": 1808
+  },
+  "brasil-1822-independencia": {
+    "arquivo": "imagens/brasil-1822-independencia.jpg",
+    "legenda": "Independência ou Morte (1888), de Pedro Américo.",
+    "alt": "Independência ou Morte (1888), de Pedro Américo.",
+    "autor": "Pedro Américo, 1888",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_Google_Art_Project.jpg",
+    "aba": "brasil",
+    "ano": 1822
+  },
+  "brasil-1824-constituicao": {
+    "arquivo": "imagens/brasil-1824-constituicao.jpg",
+    "legenda": "Capa da Constituição Política do Império do Brasil, de 1824.",
+    "alt": "Capa da Constituição Política do Império do Brasil, de 1824.",
+    "autor": "Arquivo Nacional do Brasil",
+    "licenca": "CC0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Constitui%C3%A7%C3%A3o_de_1824.jpg",
+    "aba": "brasil",
+    "ano": 1824
+  },
+  "brasil-1854-couto-ferraz": {
+    "arquivo": "imagens/brasil-1854-couto-ferraz.jpg",
+    "legenda": "Luís Pedreira do Couto Ferraz, ministro do Império responsável pela reforma de 1854, conhecida como Reforma Couto Ferraz. Litografia de Sébastien Auguste Sisson (1861).",
+    "alt": "Luís Pedreira do Couto Ferraz, ministro do Império responsável pela reforma de 1854, conhecida como Reforma Couto Ferraz. Litografia de Sébastien Auguste Sisson (1861).",
+    "autor": "Sébastien Auguste Sisson, 1861",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Luiz_Pedreira_do_Coutto_Ferraz_(cropped).jpg",
+    "aba": "brasil",
+    "ano": 1854
+  },
+  "brasil-1879-decreto-7247": {
+    "arquivo": "imagens/brasil-1879-decreto-7247.jpg",
+    "legenda": "Decreto nº 7.247, de 19 de abril de 1879, da Reforma Leôncio de Carvalho.",
+    "alt": "Decreto nº 7.247, de 19 de abril de 1879, da Reforma Leôncio de Carvalho.",
+    "autor": "Governo Imperial, 1879",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Decreto_n%C2%BA_7.247_de_19_de_abril_de_1879.png",
+    "aba": "brasil",
+    "ano": 1879
+  },
+  "brasil-1892-escola-normal": {
+    "arquivo": "imagens/brasil-1892-escola-normal.jpg",
+    "legenda": "Prédio do jardim da infância da Escola Normal de São Paulo, fotografado por Guilherme Gaensly em 1902. A Escola Normal foi o centro da reforma paulista que criou os grupos escolares.",
+    "alt": "Prédio do jardim da infância da Escola Normal de São Paulo, fotografado por Guilherme Gaensly em 1902. A Escola Normal foi o centro da reforma paulista que criou os grupos escolares.",
+    "autor": "Guilherme Gaensly, 1902",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Escola_Normal_-_jardim_da_inf%C3%A2ncia.jpg",
+    "aba": "brasil",
+    "ano": 1892
+  },
+  "brasil-1930-revolucao": {
+    "arquivo": "imagens/brasil-1930-revolucao.jpg",
+    "legenda": "Getúlio Vargas (ao centro) e seus companheiros durante a Revolução de 1930. Foto de Claro Jansson.",
+    "alt": "Getúlio Vargas (ao centro) e seus companheiros durante a Revolução de 1930. Foto de Claro Jansson.",
+    "autor": "Claro Jansson, 1930",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Revolu%C3%A7%C3%A3o_de_1930_(cropped)_restored.jpg",
+    "aba": "brasil",
+    "ano": 1930
+  },
+  "brasil-1985-tancredo": {
+    "arquivo": "imagens/brasil-1985-tancredo.jpg",
+    "legenda": "Tancredo Neves, eleito em 1985 o primeiro presidente civil depois da ditadura. Retrato oficial do tempo em que era senador (1979–1983).",
+    "alt": "Tancredo Neves, eleito em 1985 o primeiro presidente civil depois da ditadura. Retrato oficial do tempo em que era senador (1979–1983).",
+    "autor": "Agência Senado; restauração de Adam Cuerden",
+    "licenca": "CC BY",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Senador_Tancredo_Neves.jpg",
+    "aba": "brasil",
+    "ano": 1985
+  },
+  "brasil-1988-ulysses": {
+    "arquivo": "imagens/brasil-1988-ulysses.jpg",
+    "legenda": "Ulysses Guimarães, presidente da Assembleia Nacional Constituinte, com a Constituição de 1988.",
+    "alt": "Ulysses Guimarães, presidente da Assembleia Nacional Constituinte, com a Constituição de 1988.",
+    "autor": "Arquivo Agência Brasil; restauração de Wilfredor",
+    "licenca": "CC BY 3.0 BR",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Ulyssesguimaraesconstituicao_restored.jpg",
+    "aba": "brasil",
+    "ano": 1988
+  },
+  "mundo-1870-menzel": {
+    "arquivo": "imagens/mundo-1870-menzel.jpg",
+    "legenda": "Laminação de ferro, também chamada Os Ciclopes Modernos (1872–1875), de Adolph Menzel: o trabalho fabril na Segunda Revolução Industrial.",
+    "alt": "Laminação de ferro, também chamada Os Ciclopes Modernos (1872–1875), de Adolph Menzel: o trabalho fabril na Segunda Revolução Industrial.",
+    "autor": "Adolph Menzel, 1872–1875",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Adolph_Menzel_-_Eisenwalzwerk_-_Google_Art_Project.jpg",
+    "aba": "mundo",
+    "ano": 1870
+  }
+};

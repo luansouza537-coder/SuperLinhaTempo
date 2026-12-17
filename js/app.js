@@ -13,6 +13,12 @@
   const filtroTag = $("filtro-tag");
   const detalhe = $("detalhe");
 
+  // Liga cada imagem de dados/imagens.js ao acontecimento da mesma aba e ano.
+  Object.values(window.IMAGENS || {}).forEach((im) => {
+    const alvo = ((window.DADOS || {})[im.aba] || []).find((i) => i.ano === im.ano && !i.imagem);
+    if (alvo) alvo.imagem = im;
+  });
+
   const formatarAno = (ano) => (ano < 0 ? `${Math.abs(ano)} a.C.` : String(ano));
   const itens = (aba) => (window.DADOS && window.DADOS[aba]) || [];
 
@@ -25,7 +31,7 @@
 
   function textoBusca(i) {
     return [i.ano, formatarAno(i.ano), i.periodo, i.local, i.titulo, i.autor, i.obra,
-      i.descricao, i.importancia, i.nota, ...(i.tags || [])].join(" ").toLowerCase();
+      i.descricao, i.importancia, i.nota, i.imagem && i.imagem.legenda, ...(i.tags || [])].join(" ").toLowerCase();
   }
 
   function atualizarContagem() {
@@ -57,11 +63,17 @@
       const li = el("li", "ano-item");
       const btn = el("button", "ano-botao");
       btn.appendChild(el("span", "ano", formatarAno(item.ano)));
+      if (item.imagem) btn.classList.add("tem-imagem");
       const txt = el("span", "ano-textos");
       txt.appendChild(el("span", "ano-titulo", item.titulo));
       const sub = [item.periodo, item.local].filter(Boolean).join(" · ");
       if (sub) txt.appendChild(el("span", "ano-sub", sub));
       btn.appendChild(txt);
+      if (item.imagem) {
+        const mini = el("img", "ano-mini");
+        mini.src = item.imagem.arquivo; mini.alt = ""; mini.loading = "lazy";
+        btn.appendChild(mini);
+      }
       btn.addEventListener("click", () => abrirDetalhe(item, btn));
       li.appendChild(btn);
       listaAnos.appendChild(li);
@@ -79,6 +91,21 @@
 
     $("det-ano").textContent = [formatarAno(item.ano), item.periodo].filter(Boolean).join(" · ");
     $("det-titulo").textContent = item.titulo;
+
+    const im = item.imagem;
+    $("det-figura").hidden = !im;
+    if (im) {
+      const img = $("det-img");
+      img.src = im.arquivo;
+      img.alt = im.alt || im.legenda;
+      $("det-legenda").textContent = im.legenda;
+      const cred = $("det-credito");
+      cred.innerHTML = "";
+      cred.appendChild(document.createTextNode([im.autor, im.licenca].filter(Boolean).join(" · ") + " · "));
+      const a = el("a", null, "Wikimedia Commons");
+      a.href = im.fonte; a.target = "_blank"; a.rel = "noopener";
+      cred.appendChild(a);
+    }
 
     const meta = $("det-meta");
     meta.innerHTML = "";
