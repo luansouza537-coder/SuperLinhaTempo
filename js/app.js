@@ -1,8 +1,10 @@
 (function () {
   const ABAS = {
-    rs: { nome: "Rio Grande do Sul", curto: "RS" },
-    brasil: { nome: "Brasil", curto: "Brasil" },
-    mundo: { nome: "Mundo", curto: "Mundo" }
+    rs: { nome: "Rio Grande do Sul", curto: "RS", conta: "acontecimentos" },
+    brasil: { nome: "Brasil", curto: "Brasil", conta: "acontecimentos" },
+    mundo: { nome: "Mundo", curto: "Mundo", conta: "acontecimentos" },
+    pensadores: { nome: "Pensadores", curto: "Pensadores", conta: "pensadores",
+      rotulo: "Pensadores", sub: "Pelo ano de nascimento, do mais recente ao mais antigo." }
   };
   let abaAtual = "brasil";
 
@@ -38,7 +40,7 @@
     const c = $("contagem");
     c.innerHTML = "";
     Object.keys(ABAS).forEach((aba) => {
-      c.appendChild(el("span", "label", `${ABAS[aba].curto}: ${itens(aba).length} acontecimentos`));
+      c.appendChild(el("span", "label", `${ABAS[aba].curto}: ${itens(aba).length} ${ABAS[aba].conta}`));
     });
   }
 
@@ -89,7 +91,10 @@
     document.querySelectorAll(".ano-botao[aria-pressed='true']").forEach((b) => b.setAttribute("aria-pressed", "false"));
     btn.setAttribute("aria-pressed", "true");
 
-    $("det-ano").textContent = [formatarAno(item.ano), item.periodo].filter(Boolean).join(" · ");
+    // Na aba Pensadores o período (nascimento–morte) já contém o ano.
+    $("det-ano").textContent = abaAtual === "pensadores" && item.periodo
+      ? item.periodo
+      : [formatarAno(item.ano), item.periodo].filter(Boolean).join(" · ");
     $("det-titulo").textContent = item.titulo;
 
     const im = item.imagem;
@@ -157,7 +162,8 @@
   function trocarAba(aba) {
     abaAtual = aba;
     document.querySelectorAll(".aba").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.aba === aba)));
-    $("aba-rotulo").textContent = "Linha do tempo";
+    $("aba-rotulo").textContent = ABAS[aba].rotulo || "Linha do tempo";
+    $("aba-subtitulo").textContent = ABAS[aba].sub || "Do ano mais recente ao mais antigo.";
     $("aba-titulo").textContent = ABAS[aba].nome;
     busca.value = "";
     fecharDetalhe();

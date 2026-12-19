@@ -12,6 +12,7 @@ dados/fontes.js   materiais de estudo e leituras citadas
 dados/rs.js       acontecimentos do RS
 dados/brasil.js   acontecimentos do Brasil
 dados/mundo.js    acontecimentos do Mundo
+dados/pensadores.js  pensadores (ano = nascimento; negativo = a.C.)
 dados/imagens.js  imagens históricas (crédito e licença)
 imagens/          arquivos das imagens
 ```
@@ -45,6 +46,7 @@ A ordem no arquivo não importa: a página ordena do ano mais recente ao mais an
 ## Fontes
 
 - **Brasil e Mundo:** material da disciplina "Organização do Trabalho Pedagógico nos Anos Iniciais do Ensino Fundamental", Unidades 1 a 4 (arquivos `Aula_1.pdf` a `Aula_4.pdf`). Os PDFs não estão no repositório; cada acontecimento indica o arquivo e a página.
+- **Pensadores, Mundo e Brasil (1889):** material da disciplina "Pensamento Científico", Unidade 1, A construção do conhecimento científico (arquivo `A_Construção_do_Conhecimento_Científico.pdf`, referência `material("pc", página)`). Também não está no repositório.
 
 ## Imagens
 

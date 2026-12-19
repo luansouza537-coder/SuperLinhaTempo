@@ -94,6 +94,18 @@ window.DADOS = window.DADOS || {};
       referencias: [M(1, "8")]
     },
     {
+      ano: 1889,
+      periodo: "Proclamação da República",
+      titulo: "“Ordem e Progresso”: o Positivismo na República",
+      autor: "Inspirado em Auguste Comte",
+      obra: "Lema da bandeira do Brasil",
+      descricao: "O lema da bandeira, “Ordem e Progresso”, tem origem positivista e vem de uma frase de Auguste Comte. O Positivismo teve influência na formação e na estruturação da educação nacional brasileira, sobretudo no período republicano.",
+      importancia: "Mostra como uma teoria das ciências humanas entrou na política e na escola do Brasil. Ainda hoje muitas pesquisas quantitativas se baseiam no Positivismo.",
+      nota: "O material não dá o ano. A bandeira com o lema foi adotada em 19 de novembro de 1889, logo após a Proclamação da República.",
+      tags: ["Positivismo", "República"],
+      referencias: [M("pc", "48–49"), L.oliveiraPositivismo]
+    },
+    {
       ano: 1892,
       titulo: "Reforma geral da instrução pública e grupos escolares",
       obra: "Lei nº 88/1892",

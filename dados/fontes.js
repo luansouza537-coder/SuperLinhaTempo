@@ -37,6 +37,18 @@ window.DADOS = window.DADOS || {};
         { n: 3, titulo: "Aspectos a serem considerados na elaboração do PPP", inicio: 17 },
         { n: 5, titulo: "Encerramento da unidade", inicio: 36 }
       ]
+    },
+    // Outra disciplina: "Pensamento Científico", Unidade 1.
+    pc: {
+      arquivo: "A_Construção_do_Conhecimento_Científico.pdf",
+      nome: "Pensamento Científico, Unidade 1 — A construção do conhecimento científico",
+      aulas: [
+        { n: 1, titulo: "As diferentes formas de conhecimento", inicio: 1 },
+        { n: 2, titulo: "A racionalização do conhecimento no mundo moderno", inicio: 17 },
+        { n: 3, titulo: "A epistemologia do conhecimento científico", inicio: 34 },
+        { n: 4, titulo: "Perspectivas teóricas nas ciências humanas", inicio: 51 },
+        { n: 5, titulo: "Encerramento da unidade", inicio: 69 }
+      ]
     }
   };
 
@@ -71,6 +83,20 @@ window.DADOS = window.DADOS || {};
     parecer5_2007: { tipo: "parecer", titulo: "Parecer CNE/CEB nº 5, de 1º de fevereiro de 2007", link: "https://portal.mec.gov.br/cne/arquivos/pdf/pceb005_07.pdf" },
     parecer4_2008: { tipo: "parecer", titulo: "Parecer CNE/CEB nº 4, de 20 de fevereiro de 2008", link: "https://portal.mec.gov.br/cne/arquivos/pdf/2008/pceb004_08.pdf" },
     resolucao7_2010: { tipo: "resolução", titulo: "Resolução CNE/CEB nº 7, de 14 de dezembro de 2010 (DCN do ensino fundamental de 9 anos)", link: "https://portal.mec.gov.br/dmdocuments/rceb007_10.pdf" },
-    bncc: { tipo: "documento", titulo: "Base Nacional Comum Curricular", autor: "MEC, 2018" }
+    bncc: { tipo: "documento", titulo: "Base Nacional Comum Curricular", autor: "MEC, 2018" },
+    // Citadas no material de Pensamento Científico.
+    aranha: { tipo: "livro", titulo: "Filosofando: introdução à filosofia, 3. ed.", autor: "Maria Lúcia de Arruda Aranha; Maria Helena Pires Martins (Moderna, 2003)" },
+    gallo: { tipo: "livro", titulo: "Filosofia: experiência do pensamento, 2. ed.", autor: "Silvio Gallo (Scipione, 2016)" },
+    giddens: { tipo: "livro", titulo: "Sociologia, 4. ed.", autor: "Anthony Giddens (Artmed, 2005)" },
+    fuini: { tipo: "artigo", titulo: "Queda da Bastilha", autor: "Pedro Fuini (FFLCH-USP, 2022)", link: "https://www.fflch.usp.br/34302" },
+    lourencoDescartes: { tipo: "livro", titulo: "René Descartes e o cogito", autor: "Vitor Hugo Lourenço", obra: "Construção do pensamento filosófico na modernidade (Intersaberes, 2019), cap. 3, p. 108-114" },
+    lourencoLocke: { tipo: "livro", titulo: "John Locke e Ensaio sobre o entendimento humano", autor: "Vitor Hugo Lourenço", obra: "Construção do pensamento filosófico na modernidade (Intersaberes, 2019), cap. 4, p. 145-150" },
+    oliveiraPositivismo: { tipo: "artigo", titulo: "A matriz positivista na educação brasileira: uma análise das portas de entrada no período republicano", autor: "Claudemir Gonçalves de Oliveira (Diálogos Acadêmicos, v. 1, n. 1, 2010)" },
+    durkheimRegras: { tipo: "livro", titulo: "As regras do método sociológico", autor: "Émile Durkheim (Martins Fontes, 2007)" },
+    moises: { tipo: "artigo", titulo: "Émile Durkheim", autor: "Pedro Callari Trivino Moisés (Enciclopédia de Antropologia, USP, 2022)", link: "https://ea.fflch.usp.br/autor/emile-durkheim" },
+    manifesto: { tipo: "livro", titulo: "Manifesto Comunista", autor: "Karl Marx; Friedrich Engels (Nova Stella, 1980)" },
+    marxManuscritos: { tipo: "livro", titulo: "Manuscritos econômico-filosóficos", autor: "Karl Marx (Boitempo, 2004)" },
+    marconi: { tipo: "livro", titulo: "Antropologia: uma introdução, 8. ed.", autor: "Marina de Andrade Marconi; Zélia Maria Neves Presotto (Atlas, 2022)" },
+    baker: { tipo: "livro", titulo: "O que é filosofia?", autor: "Ann Baker", obra: "Filosofia: textos fundamentais comentados (Artmed, 2010), cap. 1" }
   };
 })();

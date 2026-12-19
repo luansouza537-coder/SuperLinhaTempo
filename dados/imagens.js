@@ -130,5 +130,105 @@ window.IMAGENS = {
     "fonte": "https://commons.wikimedia.org/wiki/File:Adolph_Menzel_-_Eisenwalzwerk_-_Google_Art_Project.jpg",
     "aba": "mundo",
     "ano": 1870
+  },
+  "pensadores--470-socrates": {
+    "arquivo": "imagens/pensadores--470-socrates.jpg",
+    "legenda": "Retrato de Sócrates em mármore, arte romana do século I, no Museu do Louvre. Talvez seja cópia de uma estátua de bronze de Lísipo.",
+    "alt": "Retrato de Sócrates em mármore, arte romana do século I, no Museu do Louvre. Talvez seja cópia de uma estátua de bronze de Lísipo.",
+    "autor": "Arte romana, século I",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg",
+    "aba": "pensadores",
+    "ano": -470
+  },
+  "pensadores-354-agostinho": {
+    "arquivo": "imagens/pensadores-354-agostinho.jpg",
+    "legenda": "Santo Agostinho em seu escritório, afresco de Sandro Botticelli (c. 1480).",
+    "alt": "Santo Agostinho em seu escritório, afresco de Sandro Botticelli (c. 1480).",
+    "autor": "Sandro Botticelli, c. 1480",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_050.jpg",
+    "aba": "pensadores",
+    "ano": 354
+  },
+  "pensadores-1596-descartes": {
+    "arquivo": "imagens/pensadores-1596-descartes.jpg",
+    "legenda": "Retrato de René Descartes, a partir de Frans Hals (c. 1649).",
+    "alt": "Retrato de René Descartes, a partir de Frans Hals (c. 1649).",
+    "autor": "Segundo Frans Hals",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg",
+    "aba": "pensadores",
+    "ano": 1596
+  },
+  "pensadores-1632-locke": {
+    "arquivo": "imagens/pensadores-1632-locke.jpg",
+    "legenda": "Retrato de John Locke por Godfrey Kneller (1697), no Museu Hermitage.",
+    "alt": "Retrato de John Locke por Godfrey Kneller (1697), no Museu Hermitage.",
+    "autor": "Godfrey Kneller, 1697",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg",
+    "aba": "pensadores",
+    "ano": 1632
+  },
+  "pensadores-1770-hegel": {
+    "arquivo": "imagens/pensadores-1770-hegel.jpg",
+    "legenda": "Retrato de Hegel por Jakob Schlesinger (1831).",
+    "alt": "Retrato de Hegel por Jakob Schlesinger (1831).",
+    "autor": "Jakob Schlesinger, 1831",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Hegel_portrait_by_Schlesinger_1831.jpg",
+    "aba": "pensadores",
+    "ano": 1770
+  },
+  "pensadores-1798-comte": {
+    "arquivo": "imagens/pensadores-1798-comte.jpg",
+    "legenda": "Auguste Comte no chamado retrato holandês, de Johan Hendrik Hoffmeister (1851), feito a partir de um daguerreótipo de 1849.",
+    "alt": "Auguste Comte no chamado retrato holandês, de Johan Hendrik Hoffmeister (1851), feito a partir de um daguerreótipo de 1849.",
+    "autor": "Johan Hendrik Hoffmeister, 1851",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Auguste_Comte.jpg",
+    "aba": "pensadores",
+    "ano": 1798
+  },
+  "pensadores-1818-marx": {
+    "arquivo": "imagens/pensadores-1818-marx.jpg",
+    "legenda": "Karl Marx fotografado por John Jabez Edwin Mayall em 1875.",
+    "alt": "Karl Marx fotografado por John Jabez Edwin Mayall em 1875.",
+    "autor": "John Jabez Edwin Mayall, 1875",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Karl_Marx_001.jpg",
+    "aba": "pensadores",
+    "ano": 1818
+  },
+  "pensadores-1858-durkheim": {
+    "arquivo": "imagens/pensadores-1858-durkheim.jpg",
+    "legenda": "Émile Durkheim, fundador do Funcionalismo. Foto anterior a 1918.",
+    "alt": "Émile Durkheim, fundador do Funcionalismo. Foto anterior a 1918.",
+    "autor": "Autor desconhecido",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Emile_Durkheim.jpg",
+    "aba": "pensadores",
+    "ano": 1858
+  },
+  "pensadores-1908-levi-strauss": {
+    "arquivo": "imagens/pensadores-1908-levi-strauss.jpg",
+    "legenda": "Claude Lévi-Strauss fotografado em 2005.",
+    "alt": "Claude Lévi-Strauss fotografado em 2005.",
+    "autor": "UNESCO/Michel Ravassard",
+    "licenca": "CC BY 3.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Levi-strauss_260.jpg",
+    "aba": "pensadores",
+    "ano": 1908
+  },
+  "mundo-1789-bastilha": {
+    "arquivo": "imagens/mundo-1789-bastilha.jpg",
+    "legenda": "A tomada da Bastilha, em 14 de julho de 1789. Pintura anônima do século XVIII.",
+    "alt": "A tomada da Bastilha, em 14 de julho de 1789. Pintura anônima do século XVIII.",
+    "autor": "Autor anônimo, século XVIII",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Prise_de_la_Bastille.jpg",
+    "aba": "mundo",
+    "ano": 1789
   }
 };
