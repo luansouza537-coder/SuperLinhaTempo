@@ -230,5 +230,25 @@ window.IMAGENS = {
     "fonte": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Prise_de_la_Bastille.jpg",
     "aba": "mundo",
     "ano": 1789
+  },
+  "mundo-1517-lutero": {
+    "arquivo": "imagens/mundo-1517-lutero.jpg",
+    "legenda": "Martinho Lutero, por Lucas Cranach, o Velho (1528).",
+    "alt": "Martinho Lutero, por Lucas Cranach, o Velho (1528).",
+    "autor": "Lucas Cranach, o Velho, 1528",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Martin_Luther,_1528_(Veste_Coburg).jpg",
+    "aba": "mundo",
+    "ano": 1517
+  },
+  "mundo-1300-vitruviano": {
+    "arquivo": "imagens/mundo-1300-vitruviano.jpg",
+    "legenda": "O Homem Vitruviano, de Leonardo da Vinci (c. 1492): o ser humano no centro, símbolo do Renascimento.",
+    "alt": "O Homem Vitruviano, de Leonardo da Vinci (c. 1492): o ser humano no centro, símbolo do Renascimento.",
+    "autor": "Leonardo da Vinci, c. 1492",
+    "licenca": "Domínio público",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg",
+    "aba": "mundo",
+    "ano": 1300
   }
 };
