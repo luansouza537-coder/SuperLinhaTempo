@@ -46,6 +46,8 @@ A ordem no arquivo não importa: a página ordena do ano mais recente ao mais an
 ## Fontes
 
 - **Brasil e Mundo:** material da disciplina "Organização do Trabalho Pedagógico nos Anos Iniciais do Ensino Fundamental", Unidades 1 a 4 (arquivos `Aula_1.pdf` a `Aula_4.pdf`). Os PDFs não estão no repositório; cada acontecimento indica o arquivo e a página.
+- **RS (e partes de Brasil, Mundo e Pensadores):** livro *História e Historiografia da Educação no Rio Grande do Sul* (Ripe, Souza e Oliveira, orgs., Editora Fi, 2019), de licença CC BY 4.0. Referência: `livroRS(capítulo, "páginas")`.
+- **Unidade 4 (Aula_4.pdf):** planejamento e avaliação, usada em Pensadores.
 - **Pensadores, Mundo e Brasil (1889):** material da disciplina "Pensamento Científico", Unidade 1, A construção do conhecimento científico (arquivo `A_Construção_do_Conhecimento_Científico.pdf`, referência `material("pc", página)`). Também não está no repositório.
 
 ## Imagens

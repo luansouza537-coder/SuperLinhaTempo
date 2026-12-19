@@ -250,5 +250,73 @@ window.IMAGENS = {
     "fonte": "https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg",
     "aba": "mundo",
     "ano": 1300
+  },
+  "rs-1915-quinta": {
+    "arquivo": "imagens/rs-1915-quinta.jpg",
+    "legenda": "Alunos da Escola Agrícola Municipal da Quinta com seus instrumentos de trabalho, em 1916.",
+    "alt": "Alunos da Escola Agrícola Municipal da Quinta com seus instrumentos de trabalho, em 1916.",
+    "autor": "Relatório da Escola Agrícola Municipal da Quinta (1915-1920), reproduzido no livro, p. 38",
+    "licenca": "CC BY 4.0 (livro)",
+    "fonte": "http://www.editorafi.org",
+    "fonteNome": "Editora Fi",
+    "aba": "rs",
+    "ano": 1915
+  },
+  "rs-1927-echos": {
+    "arquivo": "imagens/rs-1927-echos.jpg",
+    "legenda": "Capa do primeiro número da revista Echos do Gymnasio Nossa Senhora do Rosário (1927).",
+    "alt": "Capa do primeiro número da revista Echos do Gymnasio Nossa Senhora do Rosário (1927).",
+    "autor": "Echos, ano 1, 1927, reproduzido no livro, p. 122",
+    "licenca": "CC BY 4.0 (livro)",
+    "fonte": "http://www.editorafi.org",
+    "fonteNome": "Editora Fi",
+    "aba": "rs",
+    "ano": 1927,
+    "titulo": "Echos"
+  },
+  "rs-1905-rosario": {
+    "arquivo": "imagens/rs-1905-rosario.jpg",
+    "legenda": "Aula de datilografia no Gymnasio Nossa Senhora do Rosário, em 1929.",
+    "alt": "Aula de datilografia no Gymnasio Nossa Senhora do Rosário, em 1929.",
+    "autor": "Echos, ano 3, 1929, reproduzido no livro, p. 125",
+    "licenca": "CC BY 4.0 (livro)",
+    "fonte": "http://www.editorafi.org",
+    "fonteNome": "Editora Fi",
+    "aba": "rs",
+    "ano": 1905
+  },
+  "rs-1877-cartilha": {
+    "arquivo": "imagens/rs-1877-cartilha.jpg",
+    "legenda": "Página da cartilha Mein Rechenbuch (1933), da editora Rotermund: a casa com janelas no sótão representa a arquitetura alemã.",
+    "alt": "Página da cartilha Mein Rechenbuch (1933), da editora Rotermund: a casa com janelas no sótão representa a arquitetura alemã.",
+    "autor": "Mein Rechenbuch, reproduzido no livro, p. 187",
+    "licenca": "CC BY 4.0 (livro)",
+    "fonte": "http://www.editorafi.org",
+    "fonteNome": "Editora Fi",
+    "aba": "rs",
+    "ano": 1877
+  },
+  "rs-1938-pelotao": {
+    "arquivo": "imagens/rs-1938-pelotao.jpg",
+    "legenda": "O Pelotão da Saúde do Ginásio São José na capa do jornal O Momento, de Caxias do Sul (1938).",
+    "alt": "O Pelotão da Saúde do Ginásio São José na capa do jornal O Momento, de Caxias do Sul (1938).",
+    "autor": "O Momento, 1938, n. 287, reproduzido no livro, p. 206",
+    "licenca": "CC BY 4.0 (livro)",
+    "fonte": "http://www.editorafi.org",
+    "fonteNome": "Editora Fi",
+    "aba": "rs",
+    "ano": 1938
+  },
+  "rs-1939-revista": {
+    "arquivo": "imagens/rs-1939-revista.jpg",
+    "legenda": "Linha do tempo da Revista do Ensino do RS, de 1939 a 1994.",
+    "alt": "Linha do tempo da Revista do Ensino do RS, de 1939 a 1994.",
+    "autor": "Gervasio, Bica e Rodrigues (2019), no livro, p. 244",
+    "licenca": "CC BY 4.0 (livro)",
+    "fonte": "http://www.editorafi.org",
+    "fonteNome": "Editora Fi",
+    "aba": "rs",
+    "ano": 1939,
+    "titulo": "Revista do Ensino"
   }
 };

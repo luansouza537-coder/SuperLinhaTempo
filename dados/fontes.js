@@ -38,6 +38,17 @@ window.DADOS = window.DADOS || {};
         { n: 5, titulo: "Encerramento da unidade", inicio: 36 }
       ]
     },
+    4: {
+      arquivo: "Aula_4.pdf",
+      nome: "Unidade 4 — Planejamento e avaliação nos anos iniciais do ensino fundamental",
+      aulas: [
+        { n: 1, titulo: "O planejamento nos anos iniciais do ensino fundamental", inicio: 1 },
+        { n: 2, titulo: "A avaliação da aprendizagem nos anos iniciais", inicio: 10 },
+        { n: 3, titulo: "Instrumentos avaliativos", inicio: 21 },
+        { n: 4, titulo: "Métodos de avaliação nos anos iniciais", inicio: 30 },
+        { n: 5, titulo: "Encerramento da unidade", inicio: 41 }
+      ]
+    },
     // Outra disciplina: "Pensamento Científico", Unidade 1.
     pc: {
       arquivo: "A_Construção_do_Conhecimento_Científico.pdf",
@@ -63,6 +74,37 @@ window.DADOS = window.DADOS || {};
       obra: un.nome,
       arquivo: un.arquivo,
       paginas: String(paginas)
+    };
+  };
+
+  // Livro "História e Historiografia da Educação no Rio Grande do Sul"
+  // (Ripe, Souza e Oliveira, orgs., Editora Fi, 2019; licença CC BY 4.0).
+  // livroRS(capítulo, "páginas") devolve a referência do capítulo.
+  const CAPITULOS_RS = {
+    pref: ["Instituições escolares e cultura escolar na pauta acadêmica (prefácio)", "Luciane Sgarbi S. Grazziotin"],
+    1: ["Ensino agrícola para os meninos desvalidos: a Ordem de São José de Murialdo em Rio Grande (1914-1928)", "Hardalla Santos do Valle; Giana Lange do Amaral"],
+    2: ["A criação da Escola Polivalente de Osório no contexto das reformas da década de 1970", "Maria Augusta Martiarena de Oliveira; Valesca Brasil Costa"],
+    3: ["Memórias de normalistas e alunos do primário sobre a educação física no RS (1971-1985)", "Cristian Giacomoni; Tânia Nair Alvares Teixeira"],
+    4: ["O ensino de música no Grupo Escolar Farroupilha (1938-1945)", "Deise da Silva Santos; José Edimar de Souza"],
+    5: ["Instituições escolares que atenderam os imigrantes italianos no RS (1872-1927)", "Cassiane Curtarelli Fernandes; Gisele Belusso; Renata Brião de Castro"],
+    6: ["A revista Echos do Gymnasio Nossa Sra. do Rosário e o Ensino Comercial (1927-1944)", "Eduardo Cristiano Hass da Silva; Maria Helena Camara Bastos"],
+    7: ["A constituição do aluno no discurso escolar moderno", "Rodrigo Dullius; Betina Schuler"],
+    8: ["A escrita numérica escolar como prática normatizada: dois cadernos do Curso Primário (1958-1959)", "Fernando Ripe; Antônio Maurício Medeiros Alves"],
+    9: ["Os sínodos Rio-Grandense e de Missouri em cartilhas em língua alemã (1920-1933)", "Elias Kruger Albrecht; Patrícia Weiduschadt"],
+    10: ["Higienismo e educação na Era Vargas: o Pelotão da Saúde do Ginásio São José", "Milene Moraes de Figueiredo; Bárbara Virgínia Groff da Silva"],
+    11: ["A Escola Normal Evangélica por seus ex-alunos (1950-1965)", "Ariane dos Reis Duarte; Estela Denise Schütz Brito"],
+    12: ["A imprensa de educação e ensino: a Revista do Ensino do Rio Grande do Sul", "Simôni Costa Monteiro Gervasio; Alessandro Carvalho Bica; Tobias de Medeiros Rodrigues"],
+    13: ["A moradia estudantil e a produção de novas inteligibilidades", "Marcos Luiz Hinterholz; Doris Bittencourt Almeida"]
+  };
+  window.livroRS = function (cap, paginas) {
+    const [titulo, autor] = CAPITULOS_RS[cap];
+    return {
+      tipo: "livro",
+      titulo,
+      autor,
+      obra: "História e Historiografia da Educação no Rio Grande do Sul (Editora Fi, 2019)",
+      paginas: String(paginas),
+      link: "http://www.editorafi.org"
     };
   };
 

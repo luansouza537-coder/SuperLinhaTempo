@@ -15,9 +15,11 @@
   const filtroTag = $("filtro-tag");
   const detalhe = $("detalhe");
 
-  // Liga cada imagem de dados/imagens.js ao acontecimento da mesma aba e ano.
+  // Liga cada imagem de dados/imagens.js ao acontecimento da mesma aba e ano
+  // (e, se a imagem tiver "titulo", ao acontecimento cujo título o contém).
   Object.values(window.IMAGENS || {}).forEach((im) => {
-    const alvo = ((window.DADOS || {})[im.aba] || []).find((i) => i.ano === im.ano && !i.imagem);
+    const alvo = ((window.DADOS || {})[im.aba] || []).find((i) =>
+      i.ano === im.ano && !i.imagem && (!im.titulo || i.titulo.includes(im.titulo)));
     if (alvo) alvo.imagem = im;
   });
 
@@ -91,10 +93,12 @@
     document.querySelectorAll(".ano-botao[aria-pressed='true']").forEach((b) => b.setAttribute("aria-pressed", "false"));
     btn.setAttribute("aria-pressed", "true");
 
-    // Na aba Pensadores o período (nascimento–morte) já contém o ano.
-    $("det-ano").textContent = abaAtual === "pensadores" && item.periodo
+    // Quando o período já começa pelo ano (ex.: "1937–1942") ou é o de vida
+    // do pensador, mostra só o período.
+    const ano = formatarAno(item.ano);
+    $("det-ano").textContent = item.periodo && (abaAtual === "pensadores" || item.periodo.startsWith(String(Math.abs(item.ano))))
       ? item.periodo
-      : [formatarAno(item.ano), item.periodo].filter(Boolean).join(" · ");
+      : [ano, item.periodo].filter(Boolean).join(" · ");
     $("det-titulo").textContent = item.titulo;
 
     const im = item.imagem;
@@ -107,7 +111,7 @@
       const cred = $("det-credito");
       cred.innerHTML = "";
       cred.appendChild(document.createTextNode([im.autor, im.licenca].filter(Boolean).join(" · ") + " · "));
-      const a = el("a", null, "Wikimedia Commons");
+      const a = el("a", null, im.fonteNome || "Wikimedia Commons");
       a.href = im.fonte; a.target = "_blank"; a.rel = "noopener";
       cred.appendChild(a);
     }

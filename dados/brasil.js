@@ -6,6 +6,7 @@ window.DADOS = window.DADOS || {};
 (function () {
   const M = window.material;
   const L = window.LEITURAS;
+  const R = window.livroRS;
 
   window.DADOS.brasil = [
     {
@@ -51,11 +52,11 @@ window.DADOS = window.DADOS || {};
       ano: 1808,
       titulo: "Chegada da Corte portuguesa",
       autor: "Família real portuguesa",
-      descricao: "Com a chegada da Corte há investimentos no ensino técnico e superior. A educação popular, de estudos primários, fica esquecida.",
+      descricao: "Com a chegada da Corte há investimentos no ensino técnico e superior. A educação popular, de estudos primários, fica esquecida. Um exemplo é a Faculdade de Medicina da Bahia, fundada em 1808, que alguns estudos apontam como origem das casas de estudante no Brasil.",
       importancia: "Período de poucos avanços para a escola primária.",
       nota: "Na p. 20 o material diz que \"a partir de 1808\" a instrução primária se tornou gratuita. Isso contradiz a p. 18 do próprio material: a gratuidade veio com a Constituição de 1824.",
       tags: ["Império", "Ensino superior", "Ensino técnico"],
-      referencias: [M(1, "18"), M(1, "20")]
+      referencias: [M(1, "18"), M(1, "20"), R(13, "256")]
     },
     {
       ano: 1822,
@@ -134,6 +135,92 @@ window.DADOS = window.DADOS || {};
       nota: "O material diz \"a chegada do Estado Novo, em 1930\". Em 1930 houve a Revolução de 1930; o Estado Novo começou em 1937.",
       tags: ["República", "Era Vargas"],
       referencias: [M(1, "2–3")]
+    },
+    {
+      ano: 1930,
+      periodo: "novembro de 1930",
+      titulo: "Criação do Ministério da Educação e Saúde Pública",
+      autor: "Governo provisório de Getúlio Vargas; ministros Francisco Campos (1930–1932) e Gustavo Capanema (1934–1945)",
+      descricao: "Logo depois da Revolução de 1930 são criados o Ministério do Trabalho, Indústria e Comércio e o Ministério da Educação e Saúde Pública. A educação passa a ser organizada de forma centralizada, por decretos e reformas do governo central. Francisco Campos reforma o ensino secundário, comercial e superior; Gustavo Capanema faz as reformas conhecidas como Leis Orgânicas.",
+      importancia: "Pela primeira vez o país tem um ministério para a educação, peça do projeto de nação da Era Vargas.",
+      nota: "Na p. 198 o livro diz que em outubro de 1930 os revoltosos depuseram \"o presidente Júlio Prestes\". O deposto foi o presidente Washington Luís; Júlio Prestes havia sido eleito, mas não chegou a tomar posse.",
+      tags: ["Era Vargas", "Legislação"],
+      referencias: [R(10, "198–199")]
+    },
+    {
+      ano: 1931,
+      titulo: "Canto Orfeônico obrigatório",
+      autor: "Heitor Villa-Lobos (idealizador)",
+      obra: "Decreto nº 19.890/1931; Decreto nº 24.794/1934; Decreto nº 51.215/1961",
+      descricao: "O Canto Orfeônico, ensino de música pela prática do canto coletivo, vira disciplina obrigatória com o Decreto nº 19.890, de 18 de abril de 1931, que organizava o ensino secundário no Distrito Federal. Em 1934 o Decreto nº 24.794 o estende a todo o país e ao ensino primário. Em 1961 o Decreto nº 51.215 o substitui pela \"educação musical\".",
+      importancia: "A música na escola servia ao projeto nacionalista da Era Vargas, com ênfase nos hinos e na disciplina coletiva.",
+      tags: ["Era Vargas", "Música", "Currículo"],
+      referencias: [R(4, "82–83"), R(4, "86–88")]
+    },
+    {
+      ano: 1932,
+      titulo: "Manifesto dos Pioneiros da Educação Nova",
+      descricao: "O movimento da Escola Nova ganha força no Brasil com os Pioneiros da Educação Nova, de 1932. O aluno deixa de ser visto como receptor passivo do que o professor transmite e passa ao centro do processo educativo. Com apoio da psicologia experimental, surgem testes para classificar alunos e populações.",
+      importancia: "Marca a defesa de uma escola pública renovada, centrada na criança. Anísio Teixeira foi um dos seus nomes.",
+      nota: "Na p. 87 o livro chama o documento de \"Manifesto dos Pioneiros da República\". O nome certo é Manifesto dos Pioneiros da Educação Nova.",
+      tags: ["Escola Nova", "Era Vargas"],
+      referencias: [R(7, "145"), R(4, "87")]
+    },
+    {
+      ano: 1946,
+      titulo: "Lei Orgânica do Ensino Normal",
+      obra: "Decreto-lei nº 8.530, de 2 de janeiro de 1946",
+      descricao: "Organiza as escolas normais do país em dois ciclos. O primeiro forma regentes de ensino primário, em quatro séries, com disciplinas como português, matemática, ciências, desenho e caligrafia, canto orfeônico, trabalhos manuais e educação física. A lei pede gratuidade e prevê bolsas para quem se comprometer a lecionar pelo menos cinco anos nas zonas que precisam de professores.",
+      importancia: "Padronizou a formação de professores primários no país. Escolas como a Normal Evangélica de São Leopoldo seguiam essa lei.",
+      tags: ["Formação de professores", "Legislação"],
+      referencias: [R(11, "220–221")]
+    },
+    {
+      ano: 1952,
+      titulo: "MEC publica sugestões para o ensino de matemática no primário",
+      autor: "Ministério da Educação e Saúde",
+      descricao: "O ministério publica orientações para os programas de matemática da escola primária. Os conhecimentos matemáticos devem valer não por si mesmos, mas por serem úteis para resolver questões da vida cotidiana. Nos anos 1950 as cartilhas também orientavam o ensino. O Movimento da Matemática Moderna chegou ao RS de forma desigual, por ações de várias instituições.",
+      importancia: "Mostra como o Estado orientava o que se ensinava nas séries iniciais, algo que se vê nos cadernos escolares da época.",
+      tags: ["Currículo", "Ensino primário"],
+      referencias: [R(8, "171–172")]
+    },
+    {
+      ano: 1961,
+      titulo: "Primeira LDB",
+      obra: "Lei nº 4.024, de 20 de dezembro de 1961",
+      descricao: "Primeira Lei de Diretrizes e Bases da Educação Nacional. Foi alterada pela Lei nº 5.692/1971, na ditadura. Entre o fim do Estado Novo e 1961 houve um grande debate sobre o ensino brasileiro.",
+      importancia: "Primeira lei a organizar toda a educação nacional; a LDB atual, de 1996, é sua sucessora.",
+      nota: "O material cita a lei só de passagem. Complemento, fora do material: o projeto tramitou por 13 anos no Congresso, de 1948 a 1961.",
+      tags: ["Legislação", "LDB"],
+      referencias: [R(2, "57"), R(3, "70")]
+    },
+    {
+      ano: 1964,
+      titulo: "Ditadura civil-militar",
+      descricao: "Nos anos 1960 uma série de articulações autoritárias leva à ditadura civil-militar, com cassação de direitos políticos, censura, repressão dos movimentos sociais e tortura. Censura, controle ideológico e nacionalismo pesam também na escola. De 1968 a 1974, os \"Anos de Chumbo\", a violência foi maior; a abertura começa entre 1974 e 1979. Nos anos 1970 a educação física vira esportivização e espetáculo.",
+      importancia: "É o contexto da pedagogia tecnicista, dos acordos MEC-USAID e da Lei nº 5.692/1971. Termina em 1985.",
+      nota: "O material não dá o ano. O golpe foi em 31 de março e 1º de abril de 1964.",
+      tags: ["Ditadura"],
+      referencias: [R(3, "65–67"), R(2, "50")]
+    },
+    {
+      ano: 1965,
+      titulo: "Acordos MEC-USAID e pedagogia tecnicista",
+      autor: "Ministério da Educação e Agência dos Estados Unidos para o Desenvolvimento Internacional (USAID)",
+      descricao: "Acordos de cooperação com os Estados Unidos, ligados à Aliança para o Progresso do governo Kennedy. O acordo das escolas polivalentes duraria dois anos (31/03/1965 a 30/07/1967), mas foi renovado e vigorou até 1976, sobretudo no RS, em Minas Gerais, no Espírito Santo, na Bahia e em Pernambuco. Firma-se a ideia de que a educação técnica profissionalizante era o ideal para o Brasil. Em 1969 o MEC publica os \"Subsídios para o estudo do Ginásio Polivalente\".",
+      importancia: "Para Saviani, os elementos da pedagogia tecnicista começam a se formar na segunda metade dos anos 1960, com os acordos MEC-USAID.",
+      nota: "O livro dá o início em \"31/03/65\" (p. 57) e depois \"a partir de 1966\" (p. 60). Houve vários acordos MEC-USAID entre 1964 e 1968, o que explica as duas datas.",
+      tags: ["Ditadura", "Ensino profissionalizante"],
+      referencias: [R(2, "52"), R(2, "55–60"), L.saviani2013]
+    },
+    {
+      ano: 1971,
+      titulo: "Lei nº 5.692: ensino profissionalizante",
+      obra: "Lei nº 5.692, de 11 de agosto de 1971",
+      descricao: "Reformula o ensino de 1º e 2º graus e torna o 2º grau obrigatoriamente profissionalizante. Altera a LDB de 1961. Dela nasce a rede de escolas polivalentes, que juntava formação geral e disciplinas técnicas.",
+      importancia: "Marca da pedagogia tecnicista no Brasil, \"subordinada à lógica produtivista do mercado de trabalho\". As disciplinas técnicas só saíram com a LDB de 1996.",
+      tags: ["Ditadura", "Ensino profissionalizante", "Legislação"],
+      referencias: [R(2, "57–58"), R(12, "246")]
     },
     {
       ano: 1985,

@@ -5,8 +5,43 @@ window.DADOS = window.DADOS || {};
 (function () {
   const M = window.material;
   const L = window.LEITURAS;
+  const R = window.livroRS;
 
   window.DADOS.mundo = [
+    {
+      ano: 1540,
+      local: "Roma",
+      titulo: "Fundação da Companhia de Jesus",
+      autor: "Inácio de Loyola",
+      obra: "Ratio Studiorum (o resumo das práticas e conteúdos dos jesuítas, codificados num único documento)",
+      descricao: "Ordem religiosa católica fundada por Inácio de Loyola. Os jesuítas organizaram suas práticas de ensino em um só documento, o Ratio Studiorum, que trocou o castigo físico pela vigilância, com organização cuidadosa do espaço e do tempo. A escola que nasce daí disciplina o tempo, os espaços e os movimentos: cada saber tem seu tempo, e cada corpo, sua posição.",
+      importancia: "Foram os jesuítas que levaram a escola ao Brasil a partir de 1549. Para autores que seguem Foucault, a escola foi a instituição que melhor uniu saber, poder e disciplina.",
+      nota: "O livro dá 1534 como data de fundação. Em 1534 Inácio e seus companheiros fizeram os votos de Montmartre; a ordem foi aprovada pelo papa em 1540, que é a data de fundação mais usada.",
+      tags: ["Jesuítas", "Disciplina escolar"],
+      referencias: [R(7, "141"), L.ratio]
+    },
+    {
+      ano: 1950,
+      periodo: "anos 1950 e 1960",
+      local: "Estados Unidos",
+      titulo: "Teoria do Capital Humano",
+      autor: "Theodore W. Schultz, economista da Escola de Chicago",
+      descricao: "A teoria defende o investimento em si mesmo e a qualificação pela educação, em nome da produtividade econômica: a educação vira um valor econômico. O capital humano é o conjunto de \"capacidades, destrezas e talentos\" que, com o avanço do capitalismo, deve virar valor de troca. Nos anos 1970 o neoliberalismo ganha força.",
+      importancia: "Está na raiz do discurso do \"empresário de si\", que chega também à escola e à forma de ver o aluno.",
+      nota: "Na p. 149 o livro diz que a teoria é \"da década de 1950\" e, logo depois, que a expressão \"surgiu nos anos 1960\" com Schultz. As duas coisas cabem: as ideias circulavam nos anos 1950 e Schultz as popularizou em 1960-1961.",
+      tags: ["Trabalho e educação", "Economia da educação"],
+      referencias: [R(7, "149–150")]
+    },
+    {
+      ano: 1995,
+      titulo: "Dominique Julia e a \"cultura escolar\"",
+      autor: "Dominique Julia, historiador",
+      obra: "La culture scolaire comme objet historique (Paedagogica Historica, 1995)",
+      descricao: "O artigo de Julia, traduzido no Brasil por Gizele de Souza, firma o conceito de cultura escolar: \"um conjunto de normas que definem conhecimentos a ensinar e condutas a inculcar, e um conjunto de práticas que permitem a transmissão desses conhecimentos e a incorporação desses comportamentos\", com finalidades que mudam conforme a época. A expressão entra na história da educação na segunda metade dos anos 1990, sobretudo com historiadores europeus.",
+      importancia: "É o conceito que orienta boa parte das pesquisas sobre escolas no RS e no Brasil, inclusive as do livro sobre o RS.",
+      tags: ["Historiografia", "Cultura escolar"],
+      referencias: [R("pref", "14–15")]
+    },
     {
       ano: 476,
       periodo: "séculos V a XV",
